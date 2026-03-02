@@ -1,0 +1,236 @@
+/* ===== Body & Space Background ===== */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    color: white;
+    background-image: url("images/space.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    position: relative;
+    overflow-x: hidden;
+}
+
+/* ===== Remove bullets from lists ===== */
+ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+/* ===== Top page logo ===== */
+.top-logo {
+    display: block;
+    max-width: 150px;   /* adjust size */
+    height: auto;
+    margin: 20px auto;  /* center horizontally with spacing */
+}
+
+/* ===== Header & Navigation ===== */
+header {
+    background: rgba(0,0,0,0.7);
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0 0 10px 0;
+    animation: fadeIn 2s ease-in-out;
+}
+
+/* Navigation links */
+header nav ul {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+header nav ul li {
+    margin: 0 10px;
+}
+
+header nav a {
+    color: #00bfff; /* bright NASA cyan-blue */
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s, transform 0.3s;
+}
+
+header nav a:hover {
+    color: #ffffff;
+    text-shadow: 0 0 8px #00bfff;
+    transform: scale(1.1);
+}
+
+/* ===== Main content ===== */
+main {
+    background: rgba(0,0,0,0.6);
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 10px;
+    max-width: 800px;
+    text-align: center;
+    animation: fadeIn 2s ease-in-out;
+}
+
+/* ===== Space Facts Block ===== */
+.space-facts {
+    background: rgba(0,0,0,0.5);
+    padding: 15px 20px;
+    margin-top: 20px;
+    border-radius: 12px;
+    text-align: left;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.space-facts ul {
+    list-style-type: disc;
+    padding-left: 20px;
+}
+
+/* ===== Photo Gallery ===== */
+.gallery-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.gallery-grid img {
+    width: 350px;       /* larger size but balanced */
+    height: 350px;
+    object-fit: cover;
+    border-radius: 14px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.gallery-grid img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 12px #00bfff;
+}
+
+/* ===== Footer ===== */
+footer {
+    background: rgba(0,0,0,0.7);
+    padding: 10px;
+    text-align: center;
+    margin-top: 20px;
+}
+
+footer a {
+    color: #00bfff;
+    text-decoration: none;
+    margin: 0 5px;
+    transition: color 0.3s, transform 0.3s;
+}
+
+footer a:hover {
+    color: #ffffff;
+    text-shadow: 0 0 8px #00bfff;
+    transform: scale(1.1);
+}
+
+/* ===== Modern Rounded Input Boxes ===== */
+input[type=text],
+input[type=password],
+input[type=email],
+select {
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 12px;
+    border: 1px solid #ccc;
+    width: 80%;
+    max-width: 400px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    box-sizing: border-box;
+    font-size: 16px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+input[type=text]:focus,
+input[type=password]:focus,
+input[type=email]:focus,
+select:focus {
+    outline: none;
+    transform: scale(1.02);
+    box-shadow: 0 0 10px #00bfff;
+}
+
+/* ===== Submit/Reset Buttons ===== */
+input[type=submit],
+input[type=reset] {
+    padding: 12px 25px;
+    border-radius: 12px;
+    border: none;
+    background-color: #0b3d91; /* Dark NASA blue */
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    margin: 5px;
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+input[type=submit]:hover,
+input[type=reset]:hover {
+    background-color: #092f6a; /* Darker on hover */
+    transform: scale(1.05);
+}
+
+/* ===== Floating Stars Animation ===== */
+@keyframes floatStars {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-20px); }
+    100% { transform: translateY(0px); }
+}
+
+.star {
+    position: absolute;
+    width: 2px;
+    height: 2px;
+    background: white;
+    border-radius: 50%;
+    animation: floatStars 4s infinite ease-in-out;
+}
+
+/* ===== Fade-in Animation ===== */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* ===== Mobile responsiveness ===== */
+@media screen and (max-width: 800px) {
+    header nav ul {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    header nav ul li {
+        margin: 5px 0;
+    }
+
+    main {
+        margin: 10px;
+        padding: 15px;
+    }
+
+    input[type=text],
+    input[type=password],
+    input[type=email],
+    select {
+        width: 90%;
+    }
+
+    .gallery-grid img {
+        width: 90%;
+        height: auto;
+        max-width: 380px;
+    }
+}
